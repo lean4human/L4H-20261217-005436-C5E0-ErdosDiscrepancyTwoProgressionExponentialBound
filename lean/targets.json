@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005436-C5E0-ErdosDiscrepancyTwoProgressionExponentialBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c903413bd1f3aab15be147547079598765c8f867bea6f79932b405fad80c2eb4",
+      "source": {
+        "revision": "6e9fcb53e86f87e6db829a0c0b1e64127c343816",
+        "path": "README.md",
+        "sha256": "3613ee9e94f646b367db861b6a1835f5fb20df832e37b45180c4579e09bcd1f4",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Erdős Problems 176, problem statement, the first displayed bound after “What about”, with threshold two.",
+        "prior_credit": "Erdős and Graham raised the strict threshold one question, equivalent to discrepancy at least two. Bloom records the inclusive formulation. KitaKen1 supplies a cubic bound for lengths at least five and finite checks for the smaller feasible lengths."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real constant $C>1$ such that $N(k,2)\\le C^k$ for every integer $k\\ge 2$?",
+          "title": "Exponential interval bound for discrepancy at least two in Erdős Problem 176",
+          "value": "This target asks whether an exponential interval length suffices to force discrepancy at least two in a progression of any prescribed feasible length."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $C>1$，使得每个整数 $k\\ge 2$ 都满足 $N(k,2)\\le C^k$？",
+          "title": "埃尔德什第 176 题中保证等差数列偏差至少为二的指数上界",
+          "value": "这个目标判断指数长度的区间能否在所有可行长度上保证出现偏差至少为二的等差数列。"
+        }
+      }
+    }
+  }
 }
